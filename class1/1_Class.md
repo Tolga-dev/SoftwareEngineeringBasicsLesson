@@ -16,6 +16,23 @@
 * Class
   * unit of abstraction 
   
+java objects
+```java
+  class Car
+  {
+      String type;
+      String model;
+      int Speed;
+
+      Car(String type, String model, int Speed)
+      {
+          this.Speed = Speed;
+          this.type = type;
+          this.model = model;
+      }
+  }
+```
+
 ### Polymorphism
 a property of object software by which an abstract operation may be performed in different ways in different
 class
@@ -105,6 +122,7 @@ int main() {
 }
 
 ```
+
 Java
 ```javascript
 
@@ -138,9 +156,64 @@ class Main {
 }
 
 ```
+Java
+``` Java
+
+class Car
+{
+    String type;
+    String model;
+    int Speed;
+
+    Car(String type, String model, int Speed)
+    {
+        this.Speed = Speed;
+        this.type = type;
+        this.model = model;
+    }
+    public void WriteUrName()
+    {
+        System.out.println("brum brum");
+    }
+}
+
+class BigCar extends Car
+{
+
+    BigCar(String type, String model, int Speed)
+    {
+        super(type, model, Speed);
+
+    }
+
+    public void WriteUrName()
+    {
+        System.out.println("brom brom");
+    }
+}
+
+
+public class helloWorld {
+
+    public static void WriteNames(Car car)
+    {
+         System.out.println(car.Speed);
+         System.out.println(car.type);
+         System.out.println(car.model);
+         car.WriteUrName();
+         System.out.println("");
+    }
 
 
 
+    public static void main(String[] args) {
+        Car car = new Car("Ford", "Focus", 10);
+        BigCar bigCar = new BigCar("hello", "foo", 110);
+        WriteNames(car);
+        WriteNames(bigCar);
+    }
+}
+```
 
 * Superclass
   * contain features common
