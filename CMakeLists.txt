@@ -3,4 +3,4 @@ project(SoftwareEngineeringLessons)
 
 set(CMAKE_CXX_STANDARD 23)
 
-add_executable(SoftwareEngineeringLessons DuckGameOOP.cpp)
+add_executable(SoftwareEngineeringLessons class1/DuckGame2.cpp)

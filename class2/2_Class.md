@@ -39,7 +39,6 @@ Socket client = serverSocket.accept();
 
 output = clientSocket.getOutputStream();
 input = clientSocket.getInputStream();
-
 ```
 
 ### Objecct Client Server Framework
